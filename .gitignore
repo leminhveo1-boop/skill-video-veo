@@ -59,6 +59,7 @@ Thumbs.db
 *.log
 *.tmp
 *.zip
+*.lnk
 logs/
 flow_final_pipeline/active_mt_runner.json
 
